@@ -40,6 +40,7 @@ The current MVP includes:
 - Python
 - pandas
 - scikit-learn
+- Groq (optional LLM-assisted analyst notes)
 - Streamlit
 - TF-IDF similarity search
 - Rule-based classification
@@ -119,11 +120,15 @@ OpsOracle is designed around common support and operations workflows such as:
 - collaboration platform requests
 - support ticket routing and prioritisation
 
+## Limitations
+
+This prototype uses synthetic support tickets. Confidence scores should not be interpreted as calibrated probabilities. Optional LLM notes send ticket content to an external provider; use synthetic or appropriately redacted data only. A deterministic note generator is available as a fallback.
+
 ## Roadmap
 
 Planned improvements:
 
-- Add LLM-generated analyst notes
+- Improve LLM-generated analyst notes, including redaction and error reporting
 - Add synthetic ticket generator
 - Add knowledge-base retrieval
 - Add confidence thresholds and escalation logic
